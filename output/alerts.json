@@ -1,0 +1,87 @@
+[
+  {
+    "rule_id": "R4 TAKEOVER",
+    "severity": "CRITICAL",
+    "title": "Successful login after a lot of failures",
+    "entity": "203.0.113.66 -> ona",
+    "count": 15,
+    "first_seen": "2026-06-25T09:05:00+00:00",
+    "last_seen": "2026-06-25T09:05:47+00:00",
+    "detect_latency_s": 47.0,
+    "mitre": "T1078 Valid Accounts",
+    "evidence_ids": [
+      236
+    ]
+  },
+  {
+    "rule_id": "R5 HONEYTOKEN",
+    "severity": "CRITICAL",
+    "title": "Decoy account used",
+    "entity": "203.0.113.66 -> svc-backup-DONOTUSE",
+    "count": 1,
+    "first_seen": "2026-06-25T09:24:10+00:00",
+    "last_seen": "2026-06-25T09:24:10+00:00",
+    "detect_latency_s": 0.0,
+    "mitre": "T1496 Honeytoken",
+    "evidence_ids": [
+      275
+    ]
+  },
+  {
+    "rule_id": "R1 BRUTE_FORCE",
+    "severity": "HIGH",
+    "title": "Repeated failed logins",
+    "entity": "203.0.113.66 -> ona",
+    "count": 8,
+    "first_seen": "2026-06-25T09:05:00+00:00",
+    "last_seen": "2026-06-25T09:05:21+00:00",
+    "detect_latency_s": 21.0,
+    "mitre": "T1110 Brute Force"
+  },
+  {
+    "rule_id": "R2 CRED_STUFFING",
+    "severity": "HIGH",
+    "title": "One IP tried many accounts",
+    "entity": "198.51.100.23",
+    "count": 12,
+    "first_seen": "2026-06-25T09:12:00+00:00",
+    "last_seen": "2026-06-25T09:12:36+00:00",
+    "detect_latency_s": 36.0,
+    "mitre": "T1110.004 Credential Stuffing",
+    "evidence_ids": [
+      237,
+      238,
+      239,
+      240,
+      241,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249
+    ]
+  },
+  {
+    "rule_id": "R3 PASSWORD_SPRAY",
+    "severity": "MEDIUM",
+    "title": "Many sources, one account",
+    "entity": "admin",
+    "count": 8,
+    "first_seen": "2026-06-25T09:20:00+00:00",
+    "last_seen": "2026-06-25T09:25:15+00:00",
+    "detect_latency_s": 315.0,
+    "mitre": "T1110.003 Password Spraying",
+    "evidence_ids": [
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272
+    ]
+  }
+]

@@ -1,0 +1,275 @@
+{"id": 136, "time": "2026-06-25T09:00:02+00:00", "ip": "10.0.2.38", "user": "eimante", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 16, "time": "2026-06-25T09:00:07+00:00", "ip": "10.0.2.35", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 165, "time": "2026-06-25T09:00:15+00:00", "ip": "10.0.1.33", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 190, "time": "2026-06-25T09:00:22+00:00", "ip": "10.0.2.21", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 200, "time": "2026-06-25T09:00:49+00:00", "ip": "10.0.0.32", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 1, "time": "2026-06-25T09:00:53+00:00", "ip": "10.0.2.36", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 101, "time": "2026-06-25T09:00:54+00:00", "ip": "10.0.0.27", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 97, "time": "2026-06-25T09:01:03+00:00", "ip": "10.0.0.20", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 47, "time": "2026-06-25T09:01:07+00:00", "ip": "10.0.1.29", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 205, "time": "2026-06-25T09:01:17+00:00", "ip": "10.0.0.35", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 29, "time": "2026-06-25T09:01:18+00:00", "ip": "10.0.2.12", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 44, "time": "2026-06-25T09:01:24+00:00", "ip": "10.0.2.17", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 92, "time": "2026-06-25T09:01:40+00:00", "ip": "10.0.0.33", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 79, "time": "2026-06-25T09:02:25+00:00", "ip": "10.0.1.20", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 134, "time": "2026-06-25T09:02:27+00:00", "ip": "10.0.0.26", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 86, "time": "2026-06-25T09:02:32+00:00", "ip": "10.0.2.21", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 123, "time": "2026-06-25T09:02:51+00:00", "ip": "10.0.1.23", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 75, "time": "2026-06-25T09:02:58+00:00", "ip": "10.0.0.17", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 216, "time": "2026-06-25T09:03:01+00:00", "ip": "10.0.0.26", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 218, "time": "2026-06-25T09:03:15+00:00", "ip": "10.0.0.38", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 42, "time": "2026-06-25T09:03:21+00:00", "ip": "10.0.2.19", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 207, "time": "2026-06-25T09:03:21+00:00", "ip": "10.0.1.16", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 173, "time": "2026-06-25T09:03:22+00:00", "ip": "10.0.1.39", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 34, "time": "2026-06-25T09:03:31+00:00", "ip": "10.0.2.39", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 177, "time": "2026-06-25T09:03:39+00:00", "ip": "10.0.0.25", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 30, "time": "2026-06-25T09:04:08+00:00", "ip": "10.0.2.12", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 220, "time": "2026-06-25T09:04:08+00:00", "ip": "10.0.1.31", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 41, "time": "2026-06-25T09:04:18+00:00", "ip": "10.0.0.28", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 169, "time": "2026-06-25T09:04:22+00:00", "ip": "10.0.0.32", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 104, "time": "2026-06-25T09:04:26+00:00", "ip": "10.0.1.29", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 150, "time": "2026-06-25T09:04:30+00:00", "ip": "10.0.0.24", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 60, "time": "2026-06-25T09:04:40+00:00", "ip": "10.0.1.10", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 221, "time": "2026-06-25T09:05:00+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 222, "time": "2026-06-25T09:05:03+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 24, "time": "2026-06-25T09:05:05+00:00", "ip": "10.0.1.16", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 20, "time": "2026-06-25T09:05:06+00:00", "ip": "10.0.2.29", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 223, "time": "2026-06-25T09:05:06+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 224, "time": "2026-06-25T09:05:09+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 197, "time": "2026-06-25T09:05:10+00:00", "ip": "10.0.2.25", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 84, "time": "2026-06-25T09:05:11+00:00", "ip": "10.0.0.30", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 225, "time": "2026-06-25T09:05:12+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 226, "time": "2026-06-25T09:05:15+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 227, "time": "2026-06-25T09:05:18+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 155, "time": "2026-06-25T09:05:21+00:00", "ip": "10.0.2.11", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 228, "time": "2026-06-25T09:05:21+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 229, "time": "2026-06-25T09:05:24+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 230, "time": "2026-06-25T09:05:27+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 231, "time": "2026-06-25T09:05:30+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 96, "time": "2026-06-25T09:05:33+00:00", "ip": "10.0.1.21", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 232, "time": "2026-06-25T09:05:33+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 36, "time": "2026-06-25T09:05:35+00:00", "ip": "10.0.2.13", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 233, "time": "2026-06-25T09:05:36+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 234, "time": "2026-06-25T09:05:39+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 199, "time": "2026-06-25T09:05:42+00:00", "ip": "10.0.0.30", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 235, "time": "2026-06-25T09:05:42+00:00", "ip": "203.0.113.66", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 56, "time": "2026-06-25T09:05:43+00:00", "ip": "10.0.2.31", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 65, "time": "2026-06-25T09:05:47+00:00", "ip": "10.0.0.15", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 236, "time": "2026-06-25T09:05:47+00:00", "ip": "203.0.113.66", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 142, "time": "2026-06-25T09:05:58+00:00", "ip": "10.0.2.38", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 110, "time": "2026-06-25T09:06:16+00:00", "ip": "10.0.1.11", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 108, "time": "2026-06-25T09:06:19+00:00", "ip": "10.0.1.23", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 54, "time": "2026-06-25T09:07:32+00:00", "ip": "10.0.2.35", "user": "vilte", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 72, "time": "2026-06-25T09:07:33+00:00", "ip": "10.0.1.23", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 57, "time": "2026-06-25T09:07:41+00:00", "ip": "10.0.1.28", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 143, "time": "2026-06-25T09:07:43+00:00", "ip": "10.0.2.12", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 90, "time": "2026-06-25T09:07:50+00:00", "ip": "10.0.1.26", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 202, "time": "2026-06-25T09:08:00+00:00", "ip": "10.0.1.14", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 106, "time": "2026-06-25T09:08:16+00:00", "ip": "10.0.2.28", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 148, "time": "2026-06-25T09:08:20+00:00", "ip": "10.0.2.28", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 102, "time": "2026-06-25T09:08:23+00:00", "ip": "10.0.0.18", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 40, "time": "2026-06-25T09:08:32+00:00", "ip": "10.0.2.39", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 19, "time": "2026-06-25T09:08:36+00:00", "ip": "10.0.0.37", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 26, "time": "2026-06-25T09:08:45+00:00", "ip": "10.0.0.22", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 5, "time": "2026-06-25T09:09:09+00:00", "ip": "10.0.0.25", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 98, "time": "2026-06-25T09:09:09+00:00", "ip": "10.0.2.36", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 116, "time": "2026-06-25T09:09:24+00:00", "ip": "10.0.2.35", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 107, "time": "2026-06-25T09:09:36+00:00", "ip": "10.0.2.17", "user": "ieva", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 89, "time": "2026-06-25T09:10:07+00:00", "ip": "10.0.1.11", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 172, "time": "2026-06-25T09:10:12+00:00", "ip": "10.0.0.36", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 10, "time": "2026-06-25T09:10:13+00:00", "ip": "10.0.0.27", "user": "nojus", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 147, "time": "2026-06-25T09:10:15+00:00", "ip": "10.0.1.31", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 100, "time": "2026-06-25T09:10:24+00:00", "ip": "10.0.1.26", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 166, "time": "2026-06-25T09:10:32+00:00", "ip": "10.0.0.21", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 133, "time": "2026-06-25T09:10:38+00:00", "ip": "10.0.2.13", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 85, "time": "2026-06-25T09:10:42+00:00", "ip": "10.0.1.24", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 178, "time": "2026-06-25T09:10:49+00:00", "ip": "10.0.1.28", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 140, "time": "2026-06-25T09:10:50+00:00", "ip": "10.0.0.33", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 45, "time": "2026-06-25T09:10:51+00:00", "ip": "10.0.0.14", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 68, "time": "2026-06-25T09:11:04+00:00", "ip": "10.0.1.12", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 126, "time": "2026-06-25T09:11:20+00:00", "ip": "10.0.1.35", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 180, "time": "2026-06-25T09:11:22+00:00", "ip": "10.0.1.24", "user": "greta", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 159, "time": "2026-06-25T09:11:25+00:00", "ip": "10.0.0.17", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 83, "time": "2026-06-25T09:11:28+00:00", "ip": "10.0.0.11", "user": "greta", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 49, "time": "2026-06-25T09:11:36+00:00", "ip": "10.0.1.25", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 105, "time": "2026-06-25T09:11:39+00:00", "ip": "10.0.2.15", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 158, "time": "2026-06-25T09:11:39+00:00", "ip": "10.0.0.20", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 168, "time": "2026-06-25T09:11:51+00:00", "ip": "10.0.1.33", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 237, "time": "2026-06-25T09:12:00+00:00", "ip": "198.51.100.23", "user": "user18", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 238, "time": "2026-06-25T09:12:03+00:00", "ip": "198.51.100.23", "user": "user14", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 239, "time": "2026-06-25T09:12:06+00:00", "ip": "198.51.100.23", "user": "ieva", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 21, "time": "2026-06-25T09:12:09+00:00", "ip": "10.0.0.22", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 240, "time": "2026-06-25T09:12:09+00:00", "ip": "198.51.100.23", "user": "user16", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 241, "time": "2026-06-25T09:12:12+00:00", "ip": "198.51.100.23", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 242, "time": "2026-06-25T09:12:15+00:00", "ip": "198.51.100.23", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 243, "time": "2026-06-25T09:12:18+00:00", "ip": "198.51.100.23", "user": "user1", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 244, "time": "2026-06-25T09:12:21+00:00", "ip": "198.51.100.23", "user": "user8", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 87, "time": "2026-06-25T09:12:24+00:00", "ip": "10.0.0.18", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 245, "time": "2026-06-25T09:12:24+00:00", "ip": "198.51.100.23", "user": "user4", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 156, "time": "2026-06-25T09:12:25+00:00", "ip": "10.0.1.16", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 246, "time": "2026-06-25T09:12:27+00:00", "ip": "198.51.100.23", "user": "user10", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 219, "time": "2026-06-25T09:12:28+00:00", "ip": "10.0.1.36", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 81, "time": "2026-06-25T09:12:29+00:00", "ip": "10.0.2.29", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 247, "time": "2026-06-25T09:12:30+00:00", "ip": "198.51.100.23", "user": "user2", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 248, "time": "2026-06-25T09:12:33+00:00", "ip": "198.51.100.23", "user": "jonas", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 111, "time": "2026-06-25T09:12:34+00:00", "ip": "10.0.0.13", "user": "greta", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 249, "time": "2026-06-25T09:12:36+00:00", "ip": "198.51.100.23", "user": "nojus", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 122, "time": "2026-06-25T09:12:37+00:00", "ip": "10.0.1.33", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 250, "time": "2026-06-25T09:12:39+00:00", "ip": "198.51.100.23", "user": "user17", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 251, "time": "2026-06-25T09:12:42+00:00", "ip": "198.51.100.23", "user": "eimante", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 67, "time": "2026-06-25T09:12:43+00:00", "ip": "10.0.1.38", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 252, "time": "2026-06-25T09:12:45+00:00", "ip": "198.51.100.23", "user": "user6", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 33, "time": "2026-06-25T09:12:48+00:00", "ip": "10.0.0.10", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 253, "time": "2026-06-25T09:12:48+00:00", "ip": "198.51.100.23", "user": "user7", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 254, "time": "2026-06-25T09:12:51+00:00", "ip": "198.51.100.23", "user": "egle", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 255, "time": "2026-06-25T09:12:54+00:00", "ip": "198.51.100.23", "user": "user15", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 256, "time": "2026-06-25T09:12:57+00:00", "ip": "198.51.100.23", "user": "user13", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 257, "time": "2026-06-25T09:13:00+00:00", "ip": "198.51.100.23", "user": "kostas", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 59, "time": "2026-06-25T09:13:01+00:00", "ip": "10.0.1.34", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 258, "time": "2026-06-25T09:13:03+00:00", "ip": "198.51.100.23", "user": "user19", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 182, "time": "2026-06-25T09:13:06+00:00", "ip": "10.0.1.16", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 259, "time": "2026-06-25T09:13:06+00:00", "ip": "198.51.100.23", "user": "kestas", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 260, "time": "2026-06-25T09:13:09+00:00", "ip": "198.51.100.23", "user": "greta", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 157, "time": "2026-06-25T09:13:10+00:00", "ip": "10.0.0.10", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 261, "time": "2026-06-25T09:13:12+00:00", "ip": "198.51.100.23", "user": "user3", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 262, "time": "2026-06-25T09:13:15+00:00", "ip": "198.51.100.23", "user": "user9", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 25, "time": "2026-06-25T09:13:17+00:00", "ip": "10.0.2.23", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 263, "time": "2026-06-25T09:13:18+00:00", "ip": "198.51.100.23", "user": "user12", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 217, "time": "2026-06-25T09:13:19+00:00", "ip": "10.0.1.28", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 264, "time": "2026-06-25T09:13:21+00:00", "ip": "198.51.100.23", "user": "user0", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 62, "time": "2026-06-25T09:13:23+00:00", "ip": "10.0.1.17", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 66, "time": "2026-06-25T09:13:26+00:00", "ip": "10.0.2.29", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 82, "time": "2026-06-25T09:13:26+00:00", "ip": "10.0.0.29", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 146, "time": "2026-06-25T09:13:30+00:00", "ip": "10.0.2.34", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 76, "time": "2026-06-25T09:13:34+00:00", "ip": "10.0.1.21", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 28, "time": "2026-06-25T09:13:49+00:00", "ip": "10.0.2.39", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 70, "time": "2026-06-25T09:14:05+00:00", "ip": "10.0.2.31", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 69, "time": "2026-06-25T09:14:12+00:00", "ip": "10.0.2.15", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 131, "time": "2026-06-25T09:14:20+00:00", "ip": "10.0.0.23", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 38, "time": "2026-06-25T09:14:28+00:00", "ip": "10.0.2.22", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 50, "time": "2026-06-25T09:14:36+00:00", "ip": "10.0.2.36", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 201, "time": "2026-06-25T09:14:51+00:00", "ip": "10.0.2.14", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 213, "time": "2026-06-25T09:14:52+00:00", "ip": "10.0.1.21", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 127, "time": "2026-06-25T09:15:14+00:00", "ip": "10.0.2.27", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 15, "time": "2026-06-25T09:15:25+00:00", "ip": "10.0.0.33", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 215, "time": "2026-06-25T09:15:27+00:00", "ip": "10.0.2.12", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 13, "time": "2026-06-25T09:15:57+00:00", "ip": "10.0.2.35", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 181, "time": "2026-06-25T09:16:00+00:00", "ip": "10.0.2.18", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 53, "time": "2026-06-25T09:16:07+00:00", "ip": "10.0.2.28", "user": "vilte", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 138, "time": "2026-06-25T09:16:24+00:00", "ip": "10.0.2.38", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 161, "time": "2026-06-25T09:16:52+00:00", "ip": "10.0.0.12", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 144, "time": "2026-06-25T09:17:02+00:00", "ip": "10.0.0.16", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 174, "time": "2026-06-25T09:17:09+00:00", "ip": "10.0.0.12", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 132, "time": "2026-06-25T09:17:44+00:00", "ip": "10.0.1.22", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 3, "time": "2026-06-25T09:17:48+00:00", "ip": "10.0.1.21", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 149, "time": "2026-06-25T09:17:49+00:00", "ip": "10.0.0.13", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 17, "time": "2026-06-25T09:17:59+00:00", "ip": "10.0.1.16", "user": "greta", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 160, "time": "2026-06-25T09:18:16+00:00", "ip": "10.0.2.38", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 152, "time": "2026-06-25T09:18:21+00:00", "ip": "10.0.0.35", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 154, "time": "2026-06-25T09:18:21+00:00", "ip": "10.0.2.29", "user": "kestas", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 109, "time": "2026-06-25T09:18:26+00:00", "ip": "10.0.0.29", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 192, "time": "2026-06-25T09:18:46+00:00", "ip": "10.0.2.28", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 184, "time": "2026-06-25T09:18:58+00:00", "ip": "10.0.2.24", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 208, "time": "2026-06-25T09:19:00+00:00", "ip": "10.0.1.23", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 141, "time": "2026-06-25T09:19:04+00:00", "ip": "10.0.0.29", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 93, "time": "2026-06-25T09:19:07+00:00", "ip": "10.0.0.19", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 103, "time": "2026-06-25T09:19:07+00:00", "ip": "10.0.1.24", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 80, "time": "2026-06-25T09:19:14+00:00", "ip": "10.0.1.33", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 117, "time": "2026-06-25T09:19:24+00:00", "ip": "10.0.1.10", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 206, "time": "2026-06-25T09:19:52+00:00", "ip": "10.0.2.14", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 58, "time": "2026-06-25T09:19:58+00:00", "ip": "10.0.2.31", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 265, "time": "2026-06-25T09:20:00+00:00", "ip": "45.83.12.9", "user": "admin", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 99, "time": "2026-06-25T09:20:03+00:00", "ip": "10.0.0.15", "user": "vilte", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 71, "time": "2026-06-25T09:20:08+00:00", "ip": "10.0.1.31", "user": "greta", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 55, "time": "2026-06-25T09:20:09+00:00", "ip": "10.0.2.25", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 187, "time": "2026-06-25T09:20:09+00:00", "ip": "10.0.0.11", "user": "greta", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 195, "time": "2026-06-25T09:20:09+00:00", "ip": "10.0.0.16", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 46, "time": "2026-06-25T09:20:24+00:00", "ip": "10.0.1.13", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 189, "time": "2026-06-25T09:20:32+00:00", "ip": "10.0.0.11", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 266, "time": "2026-06-25T09:20:45+00:00", "ip": "45.83.12.88", "user": "admin", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 194, "time": "2026-06-25T09:20:47+00:00", "ip": "10.0.2.27", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 8, "time": "2026-06-25T09:20:49+00:00", "ip": "10.0.0.20", "user": "nojus", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 214, "time": "2026-06-25T09:20:56+00:00", "ip": "10.0.1.19", "user": "ona", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 130, "time": "2026-06-25T09:21:01+00:00", "ip": "10.0.1.21", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 151, "time": "2026-06-25T09:21:15+00:00", "ip": "10.0.2.13", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 78, "time": "2026-06-25T09:21:21+00:00", "ip": "10.0.0.10", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 145, "time": "2026-06-25T09:21:25+00:00", "ip": "10.0.2.23", "user": "greta", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 267, "time": "2026-06-25T09:21:30+00:00", "ip": "45.83.33.4", "user": "admin", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 175, "time": "2026-06-25T09:21:31+00:00", "ip": "10.0.0.33", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 153, "time": "2026-06-25T09:22:14+00:00", "ip": "10.0.1.16", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 268, "time": "2026-06-25T09:22:15+00:00", "ip": "45.83.33.210", "user": "admin", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 167, "time": "2026-06-25T09:22:25+00:00", "ip": "10.0.0.13", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 119, "time": "2026-06-25T09:22:26+00:00", "ip": "10.0.1.16", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 135, "time": "2026-06-25T09:22:34+00:00", "ip": "10.0.0.21", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 18, "time": "2026-06-25T09:22:39+00:00", "ip": "10.0.1.36", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 63, "time": "2026-06-25T09:22:40+00:00", "ip": "10.0.0.25", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 7, "time": "2026-06-25T09:22:46+00:00", "ip": "10.0.0.23", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 120, "time": "2026-06-25T09:22:54+00:00", "ip": "10.0.2.22", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 129, "time": "2026-06-25T09:22:54+00:00", "ip": "10.0.0.20", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 269, "time": "2026-06-25T09:23:00+00:00", "ip": "45.83.77.5", "user": "admin", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 74, "time": "2026-06-25T09:23:11+00:00", "ip": "10.0.2.29", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 37, "time": "2026-06-25T09:23:14+00:00", "ip": "10.0.2.22", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 6, "time": "2026-06-25T09:23:17+00:00", "ip": "10.0.0.23", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 12, "time": "2026-06-25T09:23:18+00:00", "ip": "10.0.0.34", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 171, "time": "2026-06-25T09:23:34+00:00", "ip": "10.0.0.31", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 52, "time": "2026-06-25T09:23:44+00:00", "ip": "10.0.2.24", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 270, "time": "2026-06-25T09:23:45+00:00", "ip": "45.83.77.140", "user": "admin", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 209, "time": "2026-06-25T09:23:49+00:00", "ip": "10.0.1.25", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 170, "time": "2026-06-25T09:23:58+00:00", "ip": "10.0.2.27", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 196, "time": "2026-06-25T09:24:04+00:00", "ip": "10.0.1.21", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 179, "time": "2026-06-25T09:24:08+00:00", "ip": "10.0.1.22", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 198, "time": "2026-06-25T09:24:10+00:00", "ip": "10.0.1.23", "user": "petras", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 275, "time": "2026-06-25T09:24:10+00:00", "ip": "203.0.113.66", "user": "svc-backup-DONOTUSE", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 9, "time": "2026-06-25T09:24:28+00:00", "ip": "10.0.2.20", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 271, "time": "2026-06-25T09:24:30+00:00", "ip": "45.83.90.17", "user": "admin", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 35, "time": "2026-06-25T09:24:31+00:00", "ip": "10.0.1.13", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 73, "time": "2026-06-25T09:24:42+00:00", "ip": "10.0.0.39", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 88, "time": "2026-06-25T09:24:46+00:00", "ip": "10.0.0.29", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 125, "time": "2026-06-25T09:24:46+00:00", "ip": "10.0.0.31", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 32, "time": "2026-06-25T09:25:04+00:00", "ip": "10.0.1.15", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 51, "time": "2026-06-25T09:25:04+00:00", "ip": "10.0.1.20", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 188, "time": "2026-06-25T09:25:10+00:00", "ip": "10.0.2.21", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 212, "time": "2026-06-25T09:25:10+00:00", "ip": "10.0.0.38", "user": "jonas", "result": "failure", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 164, "time": "2026-06-25T09:25:14+00:00", "ip": "10.0.1.35", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 11, "time": "2026-06-25T09:25:15+00:00", "ip": "10.0.0.25", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 272, "time": "2026-06-25T09:25:15+00:00", "ip": "45.83.90.222", "user": "admin", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 94, "time": "2026-06-25T09:25:25+00:00", "ip": "10.0.0.39", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 23, "time": "2026-06-25T09:25:26+00:00", "ip": "10.0.2.21", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 91, "time": "2026-06-25T09:25:28+00:00", "ip": "10.0.1.22", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 113, "time": "2026-06-25T09:25:32+00:00", "ip": "10.0.1.16", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 61, "time": "2026-06-25T09:25:33+00:00", "ip": "10.0.1.19", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 39, "time": "2026-06-25T09:25:40+00:00", "ip": "10.0.0.18", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 203, "time": "2026-06-25T09:25:42+00:00", "ip": "10.0.1.31", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 128, "time": "2026-06-25T09:25:45+00:00", "ip": "10.0.1.36", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 14, "time": "2026-06-25T09:25:51+00:00", "ip": "10.0.0.26", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 115, "time": "2026-06-25T09:25:59+00:00", "ip": "10.0.0.20", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 273, "time": "2026-06-25T09:26:00+00:00", "ip": "45.83.101.8", "user": "admin", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 2, "time": "2026-06-25T09:26:04+00:00", "ip": "10.0.2.34", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 4, "time": "2026-06-25T09:26:05+00:00", "ip": "10.0.2.29", "user": "eimante", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 22, "time": "2026-06-25T09:26:26+00:00", "ip": "10.0.0.17", "user": "jonas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 124, "time": "2026-06-25T09:26:28+00:00", "ip": "10.0.0.20", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 191, "time": "2026-06-25T09:26:28+00:00", "ip": "10.0.2.13", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 95, "time": "2026-06-25T09:26:31+00:00", "ip": "10.0.2.24", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 31, "time": "2026-06-25T09:26:40+00:00", "ip": "10.0.0.24", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 162, "time": "2026-06-25T09:26:42+00:00", "ip": "10.0.2.33", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 274, "time": "2026-06-25T09:26:45+00:00", "ip": "45.83.101.99", "user": "admin", "result": "failure", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 27, "time": "2026-06-25T09:26:52+00:00", "ip": "10.0.2.30", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 48, "time": "2026-06-25T09:26:53+00:00", "ip": "10.0.0.30", "user": "rokas", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 114, "time": "2026-06-25T09:27:13+00:00", "ip": "10.0.0.18", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 112, "time": "2026-06-25T09:27:15+00:00", "ip": "10.0.0.22", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 137, "time": "2026-06-25T09:27:18+00:00", "ip": "10.0.1.34", "user": "kestas", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 77, "time": "2026-06-25T09:27:43+00:00", "ip": "10.0.1.39", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 210, "time": "2026-06-25T09:27:46+00:00", "ip": "10.0.2.33", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 193, "time": "2026-06-25T09:27:47+00:00", "ip": "10.0.1.37", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 211, "time": "2026-06-25T09:28:30+00:00", "ip": "10.0.2.20", "user": "egle", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 118, "time": "2026-06-25T09:28:43+00:00", "ip": "10.0.0.28", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 139, "time": "2026-06-25T09:29:09+00:00", "ip": "10.0.2.33", "user": "ieva", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 183, "time": "2026-06-25T09:29:10+00:00", "ip": "10.0.2.21", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 186, "time": "2026-06-25T09:29:14+00:00", "ip": "10.0.1.17", "user": "kostas", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 64, "time": "2026-06-25T09:29:25+00:00", "ip": "10.0.1.20", "user": "nojus", "result": "success", "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+{"id": 121, "time": "2026-06-25T09:29:26+00:00", "ip": "10.0.1.35", "user": "greta", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 176, "time": "2026-06-25T09:29:39+00:00", "ip": "10.0.0.35", "user": "petras", "result": "success", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_5)"}
+{"id": 185, "time": "2026-06-25T09:29:40+00:00", "ip": "10.0.0.11", "user": "eimante", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 204, "time": "2026-06-25T09:29:41+00:00", "ip": "10.0.1.10", "user": "nojus", "result": "failure", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 43, "time": "2026-06-25T09:29:45+00:00", "ip": "10.0.2.17", "user": "vilte", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
+{"id": 163, "time": "2026-06-25T09:29:46+00:00", "ip": "10.0.1.17", "user": "ona", "result": "success", "agent": "Mozilla/5.0 (X11; Linux x86_64)"}
